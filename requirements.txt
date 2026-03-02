@@ -1,6 +1,7 @@
 streamlit
 pandas
-matplotlib
-seaborn
-openpyxl
 numpy
+matplotlib
+scikit-learn
+scipy
+statsmodels
